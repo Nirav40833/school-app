@@ -13,8 +13,8 @@ import Profile from './components/Profile';
 function App() {
 
 // લાઈન નંબર 15 અથવા જ્યાં પણ તમે ઉપયોગ કરો છો ત્યાં:
-          const apiKey = process.env.REACT_APP_GROQ_API_KEY;
-  // States
+const GROQ_API_KEY = process.env.REACT_APP_GROQ_API_KEY;  // States
+
   const [user, setUser] = useState(null);
   const [view, setView] = useState('form'); 
   const [formData, setFormData] = useState({ role: '', name: '', age: '' });
