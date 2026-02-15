@@ -1,0 +1,419 @@
+<style>
+    /* 1. Website Global Reset */
+    body, html {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    /* --- NEW: MENU SETTING (Transparent Header) --- */
+    /* અહી આપણે હેડરને ટ્રાન્સપરન્ટ કરીએ છીએ */
+    header, #masthead, .site-header, .elementor-location-header {
+        background-color: transparent !important; /* Background dur kare */
+        position: absolute !important; /* Image ni upar lave */
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 999; /* Image karta upar rakhe */
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+    /* Menu Text Color Change (Optional) */
+    /* જો મેનૂના અક્ષરો કાળા હોય અને દેખાય નહિ, તો તેને સફેદ કરવા આ લાઈન વાપરો: */
+    /* header a, .menu-item a { color: #000000 !important; } 
+    */
+    /* ------------------------------------------- */
+
+    /* 2. Hero Section Styling */
+    .custom-hero-section {
+        background-image: url('https://aromantaglobal.com/wp-content/uploads/2026/01/Gemini_Generated_Image_bye071bye071bye0-scaled.png'); 
+        background-size: cover;
+        background-position: center;
+        
+        /* Full Height */
+        height: 100vh; /* Have Transparent che etle 100vh chalase */
+        
+        /* Full Width Settings */
+        width: 100vw;
+        position: relative;
+        left: 50%;
+        right: 50%;
+        margin-left: -50vw;
+        margin-right: -50vw;
+        
+        margin-top: 0; /* Have negative margin ni jarur nathi, karan ke header absolute thai gayo che */
+        padding: 0;
+
+        font-family: 'Montserrat', 'Arial', sans-serif;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    /* Overlay */
+    .hero-overlay {
+        background: rgba(0, 0, 0, 0.4); /* Thodu light karyu */
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    /* Content */
+    .center-content {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        padding: 20px;
+        max-width: 800px;
+        margin-top: 60px; /* Menu ni niche thodi jagya */
+    }
+
+    .small-title {
+        font-size: 16px;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+        font-weight: 600;
+        color: #f1c40f;
+    }
+
+    .big-title {
+        font-size: 55px;
+        color: #fff;
+        font-weight: 800;
+        margin-bottom: 20px;
+        line-height: 1.2;
+        text-transform: uppercase;
+    }
+
+    .sub-text {
+        font-size: 18px;
+        margin-bottom: 30px;
+        color: #ddd;
+    }
+
+    .btn-shop {
+        padding: 15px 40px;
+        background-color: #e67e22;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        border-radius: 5px;
+        transition: 0.3s;
+        display: inline-block;
+        border: 2px solid #e67e22;
+    }
+    
+    .btn-shop:hover {
+        background-color: transparent;
+        color: white;
+        border: 2px solid white;
+    }
+    
+    /* Mobile */
+    @media (max-width: 768px) {
+        .big-title { font-size: 32px; }
+        .custom-hero-section { height: 100vh; }
+    }
+</style>
+
+<div class="custom-hero-section">
+    <div class="hero-overlay"></div>
+    <div class="center-content">
+        <p class="small-title">Premium Quality Spices</p>
+        <h1 class="big-title">Welcome To Aromanta Global</h1>
+        <p class="sub-text">Global Trading, Distribution & Consulting</p>
+        <a href="https://aromantaglobal.com/products/" class="btn-shop">View Our Products</a>
+    </div>
+</div>
+<!-- -===================================================================== -->
+ <style>
+
+    /* 1. Website Reset */
+    body, html {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    /* --- FORCE TRANSPARENT HEADER (મેનૂનું બેકગ્રાઉન્ડ કાઢવા માટે) --- */
+    .site-header, .ast-main-header-bar, .main-header-bar, header {
+        background-color: transparent !important; /* Safed color kadhi nakhe */
+        background-image: none !important;
+        position: absolute !important; /* Image ni upar lave */
+        top: 0;
+        left: 0;
+        width: 100%;
+        border: none !important;
+        box-shadow: none !important;
+        z-index: 999;
+    }
+
+    /* જો મેનૂના અક્ષરો દેખાતા ન હોય તો તેને સફેદ કરવા */
+    .ast-builder-menu .menu-item > .menu-link,
+    .main-header-menu .menu-link,
+    .ast-header-break-point .main-header-menu {
+        color: #ffffff !important;
+    }
+    /* --------------------------------------------------------- */
+
+    /* 2. Hero Section Styling */
+    .custom-hero-section {
+        background-image: url('https://aromantaglobal.com/wp-content/uploads/2026/01/Gemini_Generated_Image_bye071bye071bye0-scaled.png'); 
+        background-size: cover;
+        background-position: center;
+        
+        /* Full Screen Height */
+        height: 100vh;
+        
+        /* Full Width Magic */
+        width: 100vw;
+        position: relative;
+        left: 50%;
+        right: 50%;
+        margin-left: -50vw;
+        margin-right: -50vw;
+        
+        margin-top: 0 !important; /* Have margin 0 j rakhjo */
+        padding: 0;
+        
+        font-family: 'Montserrat', 'Arial', sans-serif;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    /* Dark Overlay */
+    .hero-overlay {
+        background: rgba(0, 0, 0, 0.4);
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+    }
+
+    /* Content Box */
+    .center-content {
+        position: relative;
+        z-index: 10;
+        text-align: center;
+        padding: 20px;
+        max-width: 800px;
+        /* Menu upar aavi gayu hovathi thodu niche lavvu */
+        padding-top: 120px; 
+    }
+
+    .small-title {
+        font-size: 16px;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+        font-weight: 600;
+        color: #f1c40f;
+    }
+
+    .big-title {
+        font-size: 55px;
+        color: #fff;
+        font-weight: 800;
+        margin-bottom: 20px;
+        line-height: 1.2;
+        text-transform: uppercase;
+    }
+
+    .sub-text {
+        font-size: 18px;
+        margin-bottom: 30px;
+        color: #ddd;
+    }
+
+    .btn-shop {
+        padding: 15px 40px;
+        background-color: #e67e22;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        border-radius: 5px;
+        transition: 0.3s;
+        display: inline-block;
+        border: 2px solid #e67e22;
+    }
+    
+    .btn-shop:hover {
+        background-color: transparent;
+        color: white;
+        border: 2px solid white;
+    }
+
+    @media (max-width: 768px) {
+        .big-title { font-size: 32px; }
+        .custom-hero-section { height: 100vh; }
+    }
+</style>
+
+<div class="custom-hero-section">
+    <div class="hero-overlay"></div>
+    <div class="center-content">
+        <p class="small-title">Premium Quality Spices</p>
+        <h1 class="big-title">Welcome To Aromanta Global</h1>
+        <p class="sub-text">Global Trading, Distribution & Consulting</p>
+        <a href="https://aromantaglobal.com/products/" class="btn-shop">View Our Products</a>
+    </div>
+</div>
+
+
+
+
+
+<!-- ============================== -->
+
+
+
+<style>
+
+    /* 1. Website Reset */
+    body, html {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    /* --- FORCE TRANSPARENT HEADER (મેનૂનું બેકગ્રાઉન્ડ કાઢવા માટે) --- */
+    .site-header, .ast-main-header-bar, .main-header-bar, header {
+        background-color: transparent !important; /* Safed color kadhi nakhe */
+        background-image: none !important;
+        position: absolute !important; /* Image ni upar lave */
+        top: 0;
+        left: 0;
+        width: 100%;
+        border: none !important;
+        box-shadow: none !important;
+        z-index: 999;
+    }
+
+    /* જો મેનૂના અક્ષરો દેખાતા ન હોય તો તેને સફેદ કરવા */
+    .ast-builder-menu .menu-item > .menu-link,
+    .main-header-menu .menu-link,
+    .ast-header-break-point .main-header-menu {
+        color: #ffffff !important;
+    }
+    /* --------------------------------------------------------- */
+
+    /* 2. Hero Section Styling */
+    .custom-hero-section {
+        background-image: url('https://aromantaglobal.com/wp-content/uploads/2026/01/Gemini_Generated_Image_bye071bye071bye0-scaled.png'); 
+        background-size: cover;
+        background-position: center;
+        
+        /* Full Screen Height */
+        height: 100vh;
+        
+        /* Full Width Magic */
+        width: 100vw;
+        position: relative;
+        left: 50%;
+        right: 50%;
+        margin-left: -50vw;
+        margin-right: -50vw;
+        
+        margin-top: 0 !important; /* Have margin 0 j rakhjo */
+        padding: 0;
+        
+        font-family: 'Montserrat', 'Arial', sans-serif;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    /* Dark Overlay */
+    .hero-overlay {
+        background: rgba(0, 0, 0, 0.4);
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+    }
+
+    /* Content Box */
+    .center-content {
+        position: relative;
+        z-index: 10;
+        text-align: center;
+        padding: 20px;
+        max-width: 800px;
+        /* Menu upar aavi gayu hovathi thodu niche lavvu */
+        padding-top: 120px; 
+    }
+
+    .small-title {
+        font-size: 16px;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+        font-weight: 600;
+        color: #f1c40f;
+    }
+
+    .big-title {
+        font-size: 55px;
+        color: #fff;
+        font-weight: 800;
+        margin-bottom: 20px;
+        line-height: 1.2;
+        text-transform: uppercase;
+    }
+
+    .sub-text {
+        font-size: 18px;
+        margin-bottom: 30px;
+        color: #ddd;
+    }
+
+    .btn-shop {
+        padding: 15px 40px;
+        background-color: #e67e22;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        border-radius: 5px;
+        transition: 0.3s;
+        display: inline-block;
+        border: 2px solid #e67e22;
+    }
+    
+    .btn-shop:hover {
+        background-color: transparent;
+        color: white;
+        border: 2px solid white;
+    }
+
+    @media (max-width: 768px) {
+        .big-title { font-size: 32px; }
+        .custom-hero-section { height: 100vh; }
+    }
+</style>
+<div class="custom-hero-section">
+    <div class="hero-overlay"></div>
+    <div class="center-content">
+        <p class="small-title">Premium Quality Spices</p>
+        <h1 class="big-title">Welcome To Aromanta Global</h1>
+        <p class="sub-text">Global Trading, Distribution & Consulting</p>
+        <a href="https://aromantaglobal.com/products/" class="btn-shop">View Our Products</a>
+    </div>
+</div>
